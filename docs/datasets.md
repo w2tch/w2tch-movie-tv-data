@@ -31,7 +31,7 @@ YouTube file: `date, rank, views_day, views_total, video_title, video_type, publ
 | [Hugging Face: w2tch](https://huggingface.co/w2tch) | One file per day, so the whole history is there. Datasets: `daily-pulse`, `wikipedia-movies-tv-top250`, `youtube-trailers-top250` |
 | [Kaggle: davidmorgan223](https://www.kaggle.com/davidmorgan223) | Daily Pulse, Wikipedia and YouTube sets, plus top 100 per streaming platform; a [quick-start notebook](https://www.kaggle.com/datasets/davidmorgan223/w2tch-daily-pulse) |
 | [Zenodo](https://doi.org/10.5281/zenodo.24932289) | Citable archive, DOI 10.5281/zenodo.24932289 (always resolves to the latest archived version; updated by hand, not daily) |
-| [SourceForge](https://sourceforge.net/projects/w2tch-pulse/files/) | Daily copy of the three CSVs |
+| [GitHub: w2tch-movie-tv-data](https://github.com/w2tch/w2tch-movie-tv-data) | Daily snapshot of the top 100 movies and shows in `latest/`, with every earlier day in the git history |
 
 Google Dataset Search lists the datasets through schema.org markup on [/pulse-methodology/](https://w2tch.com/pulse-methodology/), [/wikipedia/](https://w2tch.com/wikipedia/) and [/trailers/](https://w2tch.com/trailers/).
 

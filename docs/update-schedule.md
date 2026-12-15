@@ -5,7 +5,7 @@ All times UTC. Last checked against the live schedule: 2026-12-15.
 | What | How often |
 |---|---|
 | Pulse, daily charts, "top today" for movies, shows and people | Once a day, the daily job starts at 12:00 |
-| Public CSVs (Pulse, Wikipedia, YouTube, per-platform) | Right after the daily job, usually within an hour; mirrored to SourceForge at 15:00 |
+| Public CSVs (Pulse, Wikipedia, YouTube, per-platform) | Right after the daily job, usually within an hour |
 | Hugging Face dataset files | One file per day, added after the CSV export; missing days are back-filled |
 | Catalog: new and changed movies and shows (TMDB queue) | Every 10 minutes, in small batches |
 | TMDB trending lists | Every 6 hours |

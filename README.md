@@ -30,7 +30,9 @@ This repository holds **documentation and open data only**. It is a reference fo
 | Wikipedia | top 250 movie and TV pages by pageviews | https://w2tch.com/data/w2tch-wikipedia-movies-tv-top250.csv |
 | YouTube trailers | top 250 trailers by daily views | https://w2tch.com/data/w2tch-youtube-trailers-top250.csv |
 
-Mirrors with full history: [Hugging Face](https://huggingface.co/w2tch), [Kaggle](https://www.kaggle.com/davidmorgan223), [Zenodo DOI 10.5281/zenodo.24932289](https://doi.org/10.5281/zenodo.24932289), [SourceForge](https://sourceforge.net/projects/w2tch-pulse/). Details: [docs/datasets.md](docs/datasets.md).
+Mirrors with full history: [Hugging Face](https://huggingface.co/w2tch), [Kaggle](https://www.kaggle.com/davidmorgan223), [Zenodo DOI 10.5281/zenodo.24932289](https://doi.org/10.5281/zenodo.24932289). Details: [docs/datasets.md](docs/datasets.md).
+
+Windows app that browses these charts offline: [W2TCH Pulse Viewer](https://github.com/w2tch/w2tch-pulse-viewer) (open source, MIT).
 
 ## Guide
 
